@@ -59,5 +59,95 @@
 
 ***
 
+## <code> servers </code>
+
+<table>
+<tr> 
+<thead>
+<th>Column Name</th>
+<th>Data Type</th>
+<th>Details</th>
+</thead>
+</tr>
+<tbody>
+<tr>
+<td align='left'> <code> id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, primary key </td>
+</tr>
+<tr>
+<td align='left'> <code> name </code> </td>
+<td align='center'> string </td>
+<td align='left'> not null, indexed, unique </td>
+</tr>
+<tr>
+<td align='left'> <code> admin_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, unique </td>
+</tr>
+<tr>
+<td align='left'> <code> public </code> </td>
+<td align='center'> bool </td>
+<td align='left'> </td>
+</tr>
+<tr>
+<td align='left'> <code> created_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+<tr>
+<td align='left'> <code> updated_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+</tbody>
+</table> 
+
+* index on <code>name, unique: true</code>
+* <code>admin_id </code> references <code> users </code>
+
+***
+
+## <code> users_on_server </code>
+
+<table>
+<tr> 
+<thead>
+<th>Column Name</th>
+<th>Data Type</th>
+<th>Details</th>
+</thead>
+</tr>
+<tbody>
+<tr>
+<td align='left'> <code> id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, primary key </td>
+</tr>
+<tr>
+<td align='left'> <code> user_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, indexed, unique </td>
+</tr>
+<tr>
+<td align='left'> <code> server_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, unique </td>
+</tr>
+<tr>
+<td align='left'> <code> created_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+</tbody>
+</table> 
+
+* <code>user_id </code> references <code> users </code>
+* <code>server_id </code> references <code> servers </code>
+* index on <code>[:user_id, :server_id], unique: true</code>
+
+
+***
+
 
 
