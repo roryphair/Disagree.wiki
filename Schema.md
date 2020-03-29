@@ -135,6 +135,11 @@
 <td align='left'> not null, unique </td>
 </tr>
 <tr>
+<td align='left'> <code> role </code> </td>
+<td align='center'> string </td>
+<td align='left'> not null </td>
+</tr>
+<tr>
 <td align='left'> <code> created_at </code> </td>
 <td align='center'> datetime </td>
 <td align='left'> not null </td>
@@ -149,5 +154,134 @@
 
 ***
 
+## <code> channels </code>
 
+<table>
+<tr> 
+<thead>
+<th>Column Name</th>
+<th>Data Type</th>
+<th>Details</th>
+</thead>
+</tr>
+<tbody>
+<tr>
+<td align='left'> <code> id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, primary key </td>
+</tr>
+<tr>
+<td align='left'> <code> server_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, indexed, unique </td>
+</tr>
+<tr>
+<td align='left'> <code> name </code> </td>
+<td align='center'> string </td>
+<td align='left'> not null </td>
+</tr>
+<tr>
+<td align='left'> <code> created_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+<tr>
+<td align='left'> <code> updated_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+</tbody>
+</table> 
+
+* <code>server_id </code> references <code> servers </code>
+* index on <code>[:server_id, :name], unique: true</code>
+
+***
+## <code> channel_chats </code>
+
+<table>
+<tr> 
+<thead>
+<th>Column Name</th>
+<th>Data Type</th>
+<th>Details</th>
+</thead>
+</tr>
+<tbody>
+<tr>
+<td align='left'> <code> id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, primary key </td>
+</tr>
+<tr>
+<td align='left'> <code> channel_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, indexed </td>
+</tr>
+<tr>
+<td align='left'> <code> user_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, indexed </td>
+</tr>
+<tr>
+<td align='left'> <code> body </code> </td>
+<td align='center'> string </td>
+<td align='left'> not null </td>
+</tr>
+<tr>
+<td align='left'> <code> created_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+</tbody>
+</table> 
+
+* <code>user_id </code> references <code> users </code>
+* <code>channel_id </code> references <code> channels </code>
+* index on <code>[:channel_id, :user_id], unique: true</code>
+
+***
+## <code> private_chats </code>
+
+<table>
+<tr> 
+<thead>
+<th>Column Name</th>
+<th>Data Type</th>
+<th>Details</th>
+</thead>
+</tr>
+<tbody>
+<tr>
+<td align='left'> <code> id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, primary key </td>
+</tr>
+<tr>
+<td align='left'> <code> author_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, indexed </td>
+</tr>
+<tr>
+<td align='left'> <code> receiver_id </code> </td>
+<td align='center'> integer </td>
+<td align='left'> not null, indexed </td>
+</tr>
+<tr>
+<td align='left'> <code> body </code> </td>
+<td align='center'> string </td>
+<td align='left'> not null </td>
+</tr>
+<tr>
+<td align='left'> <code> created_at </code> </td>
+<td align='center'> datetime </td>
+<td align='left'> not null </td>
+</tr>
+</tbody>
+</table> 
+
+* <code>author_id </code> references <code> users </code>
+* <code>receiver_id </code> references <code> users </code>
+
+***
 
