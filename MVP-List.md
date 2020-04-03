@@ -1,4 +1,4 @@
-Disscord is a Discord clone that allows users to chat with ours in channels on servers, and allows private messages between users.
+Disagree is a Discord clone that allows users to chat with ours in channels on servers, and allows private messages between users.
 ## 1. Hosting on Heroku 
 
 ## 2. Create, Log in, Demo Accounts (2 days)
