@@ -1,6 +1,6 @@
 Welcome to the Disagree wiki!
 
-# Disscord Design Documents
+# Disagree Design Documents
 
 * [MVP List](https://github.com/roryphair/Disscord/wiki/MVP-List)
 * [Schema](https://github.com/roryphair/Disscord/wiki/Schema)
