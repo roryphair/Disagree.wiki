@@ -83,7 +83,7 @@
 <tr>
 <td align='left'> <code> admin_id </code> </td>
 <td align='center'> integer </td>
-<td align='left'> not null, unique </td>
+<td align='left'> not null </td>
 </tr>
 <tr>
 <td align='left'> <code> public </code> </td>
