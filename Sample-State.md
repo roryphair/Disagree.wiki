@@ -52,25 +52,7 @@
                 server: 2
             }
         },
-        users_on_server: {
-            1: {
-                user_id: 1,
-                server_id: 1
-              },
-            2: {
-                user_id: 2,
-                server_id: 1
-            },
-            3: {
-                user_id: 1,
-                server_id: 2
-            }
-            4: {
-                user_id: 3,
-                server_id: 2
-            }
-        },
-        private_chats: {
+        direct_messages: {
             1: {
                 body: 'hey'
                 author_id: 1,
