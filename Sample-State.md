@@ -60,8 +60,8 @@
                 },
             2: {
                 body: "what do you want? you don't even have a lizard ",
-                user_id: 2,
-                channel_id: 1
+                author_id: 3,
+                receiver_id: 1
             }
   
         },
