@@ -6,17 +6,20 @@
             1: {
                 id: 1,
                 username: "Big Lizard Handler",
-                serversOnIds: [1,2]
+                servers: [1,2],
+                userDms: [2,3]
             },
             2: {
                 id: 2,
                 username: "Monitor Lizard Roy",
-                serversOnIds: [1]
+                servers: [1],
+                userDms: [1]
             },
             3: {
                 id: 3,
                 username: "Geeko Fireman",
-                serversOnIds: [2]
+                servers: [2],
+                userDms: [1]
             }
       },
       servers: {
@@ -52,31 +55,17 @@
                 server: 2
             }
         },
-        direct_messages: {
+        messages: {
             1: {
                 body: 'hey'
                 author_id: 1,
-                receiver_id: 3
                 },
             2: {
                 body: "what do you want? you don't even have a lizard ",
                 author_id: 3,
-                receiver_id: 1
             }
-  
+ 
         },
-        channel_chats: {
-            1: {
-                body: 'Who wants to be my friend'
-                user_id: 1,
-                channel_id: 1
-                },
-            2: {
-                body: 'No one'
-                user_id: 2,
-                channel_id: 1
-            }
-        }
       
     },
     ui: {
