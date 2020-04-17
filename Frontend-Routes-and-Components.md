@@ -12,7 +12,7 @@ The following routes, defined in `App`, will render the main component and the c
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* /channels
+* `/channels`
   * `/servers`
      * `ServersIndex`
         * `ChannelsIndex`
