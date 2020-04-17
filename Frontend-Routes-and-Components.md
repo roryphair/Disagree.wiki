@@ -12,10 +12,11 @@ The following routes, defined in `App`, will render the main component and the c
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `/servers`
-   * `ServersIndex`
-      * `ChannelsIndex`
-         * `ChannelChats`
-* `/messages`
-   * `/chatsIndex`
-      * `chatMessages`
+* /channels
+  * `/servers`
+     * `ServersIndex`
+        * `ChannelsIndex`
+           * `ChannelChats`
+  * `/messages`
+     * `/dmIndex`
+        * `dms`
