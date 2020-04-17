@@ -13,13 +13,14 @@ Disagree is a Discord clone that allows users to chat with ours in channels on s
 
 ## 4. Server Channels (2 Days)
 * Within a server, Users can create channels
-* Channels can be edited by Users with certain permissions
+* Channels can be edited and deleted by Users with certain permissions
 
 ## 5. Chat (2 Days)
 * Users can chat with other users
-* Users can edit their own messages 
+* Users can edit and delete their own messages 
 
 ## 6. Direct Messaging (2 Days)
 * Users can directly message other users, those messages are not visible to others.
+* Users can edit and delete their own messages.
 
 ## 7. Production README (0.5 Days)
